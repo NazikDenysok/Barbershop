@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Барбершоп</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="./img/logo.jpg" type="image/x-icon">
+    <script src="./index.js" type="module" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Barber Shop</h1>
+    </header>
+    <nav>
+        <a href="#">Головна</a>
+        <a href="#">Майстри</a>
+        <a href="#">Послуги</a>
+        <a href="#">Контакти</a>
+    </nav>
+
+    <section class="masters">
+        <div class="master">
+            <img src="./img/Ivan.png" alt="Майстер 1">
+            <h2>Іван</h2>
+            <p>Експерт стрижок та бороди</p>
+        </div>
+        <div class="master">
+            <img src="./img/Oleksiy.png" alt="Майстер 2">
+            <h2>Олексій</h2>
+            <p>Майстер класичних та сучасних стрижок</p>
+        </div>
+        <div class="master">
+            <img src="./img/Maxim.png" alt="Майстер 3">
+            <h2>Максим</h2>
+            <p>Професіонал гоління та укладок</p>
+        </div>
+    </section>
+    <section id="services" class="services">
+        <h2>Наші послуги</h2>
+        <div class="service-list">
+            <div class="service">
+                <h3>Чоловіча стрижка</h3>
+                <p>Класичні та сучасні чоловічі стрижки від наших майстрів.</p>
+            </div>
+            <div class="service">
+                <h3>Гоління та оформлення бороди</h3>
+                <p>Традиційне гоління та догляд за бородою з використанням професійних засобів.</p>
+            </div>
+            <div class="service">
+                <h3>Укладка та стиль</h3>
+                <p>Стильні укладки для будь-якого образу та події.</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Секція Контакти -->
+    <section id="contacts" class="contacts">
+        <h2>Контакти</h2>
+        <p>Адреса: вул. Центральна, 12, Київ</p>
+        <p>Телефон: +380 99 123 45 67</p>
+        <p>Email: info@barbershop.com</p>
+        <form class="contact-form">
+            <input type="text" placeholder="Ваше ім'я" required>
+            <input type="email" placeholder="Ваш Email" required>
+            <textarea placeholder="Повідомлення" required></textarea>
+            <button type="submit">Відправити</button>
+        </form>
+    </section>
+
+    <footer>
+        &copy; 2026 Barber Shop. Всі права захищені.
+    </footer>
+</body>
+
+</html>
